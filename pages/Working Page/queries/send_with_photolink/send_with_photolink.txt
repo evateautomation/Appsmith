@@ -1,0 +1,17 @@
+{{
+{
+  doc_files: doc_fpicker.files,
+  session_id: appsmith.store.session_id,
+  applicant_phone: applicant_phone.text,
+  current_address: applicant_current_address_inp.text,
+  send_photo_link: send_photo_link.isSwitchedOn,
+  applicant_email: applicant_email.text,
+
+  name: Select_statemachine_crif_req_temp_tab1.data?.[0]?.name,
+  dob: Select_statemachine_crif_req_temp_tab1.data?.[0]?.dob,
+  pan_no: Select_statemachine_crif_req_temp_tab1.data?.[0]?.pan_no,
+  aadhaar_no: Select_statemachine_crif_req_temp_tab1.data?.[0]?.aadhaar_no,
+  aadhaar_address: Select_statemachine_crif_req_temp_tab1.data?.[0]?.address,
+	requestor_email : appsmith.user.email
+}
+}}

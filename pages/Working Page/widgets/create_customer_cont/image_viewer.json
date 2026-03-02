@@ -1,0 +1,52 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 66,
+  "boxShadow": "none",
+  "defaultImage": "{{appsmith.store.img_url}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "defaultImage"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "enableDownload": false,
+  "enableRotation": true,
+  "flexVerticalAlignment": "start",
+  "image": "",
+  "imageShape": "RECTANGLE",
+  "isLoading": false,
+  "isVisible": "{{ appsmith.store.image_viewer_visibility }}",
+  "key": "cfkl1g2u2u",
+  "leftColumn": 22,
+  "maxZoomLevel": 8,
+  "mobileBottomRow": 82,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 12,
+  "mobileTopRow": 70,
+  "needsErrorInfo": false,
+  "objectFit": "contain",
+  "originalBottomRow": 96,
+  "originalTopRow": 72,
+  "parentColumnSpace": 19.625,
+  "parentId": "2z5yxb8kn9",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "topRow": 29,
+  "type": "IMAGE_WIDGET",
+  "version": 1,
+  "widgetId": "sse2avmnpt",
+  "widgetName": "image_viewer"
+}

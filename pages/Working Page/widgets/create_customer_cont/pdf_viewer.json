@@ -1,0 +1,43 @@
+{
+  "animateLoading": true,
+  "bottomRow": 121,
+  "docUrl": "{{appsmith.store.pdf_url}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "docUrl"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isCanvas": false,
+  "isLoading": false,
+  "isVisible": "{{ appsmith.store.pdf_viewer_visibility}}",
+  "key": "nwcc8m0yzm",
+  "leftColumn": 0,
+  "mobileBottomRow": 69,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 29,
+  "needsErrorInfo": false,
+  "originalBottomRow": 72,
+  "originalTopRow": 45,
+  "parentColumnSpace": 19.625,
+  "parentId": "2z5yxb8kn9",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "topRow": 94,
+  "type": "DOCUMENT_VIEWER_WIDGET",
+  "version": 1,
+  "widgetId": "hp7uhponpg",
+  "widgetName": "pdf_viewer"
+}

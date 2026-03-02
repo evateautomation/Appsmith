@@ -1,0 +1,12 @@
+SELECT
+  *
+FROM
+  statemachine.crif_req_temp_table
+WHERE
+  "session_id" ilike '{{appsmith.store.session_id}}'
+ORDER BY
+  "{{crif_data_table.sortOrder.column || 'id'}}" {{crif_data_table.sortOrder.order !== "desc" ? "" : "DESC"}}
+LIMIT
+  {{crif_data_table.pageSize}}
+OFFSET
+  {{crif_data_table.pageOffset}}

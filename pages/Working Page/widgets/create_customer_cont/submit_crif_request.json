@@ -1,0 +1,63 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 125,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{\n  !(\n    applicant_phone.text?.trim() &&\n    applicant_email.text?.trim() &&\n    applicant_current_address_inp.text?.trim() &&\n    crif_data_table.tableData?.length === 1 &&\n    crif_data_table.tableData[0]?.name?.toString().trim() &&\n    crif_data_table.tableData[0]?.dob?.toString().trim() &&\n    crif_data_table.tableData[0]?.pan_no?.toString().trim() &&\n    crif_data_table.tableData[0]?.aadhaar_no?.toString().trim() &&\n    crif_data_table.tableData[0]?.address?.toString().trim() &&\n    crif_data_table.tableData[0]?.phone?.toString().trim()\n  )\n}}\n",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "ox67nask64",
+  "leftColumn": 0,
+  "minWidth": 120,
+  "mobileBottomRow": 80,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 16,
+  "mobileTopRow": 76,
+  "needsErrorInfo": false,
+  "onClick": "{{ SubmitActions.submitCustomer() }}",
+  "originalBottomRow": 100,
+  "originalTopRow": 96,
+  "parentColumnSpace": 19.625,
+  "parentId": "2z5yxb8kn9",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 64,
+  "text": "Submit CRIF Request",
+  "topRow": 121,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "8z5iffiyt6",
+  "widgetName": "submit_crif_request"
+}

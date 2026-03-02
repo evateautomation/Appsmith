@@ -1,0 +1,12 @@
+SELECT
+  *
+FROM
+  statemachine.aadhaarpan_upload_temp_table
+WHERE
+  "session_id" ilike '{{appsmith.store.session_id}}'
+ORDER BY
+  "{{aadhaarpan_table_data.sortOrder.column || 'id'}}" {{aadhaarpan_table_data.sortOrder.order !== "desc" ? "" : "DESC"}}
+LIMIT
+  {{aadhaarpan_table_data.pageSize}}
+OFFSET
+  {{aadhaarpan_table_data.pageOffset}}

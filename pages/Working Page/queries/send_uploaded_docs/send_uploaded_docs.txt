@@ -1,0 +1,11 @@
+{{
+
+{
+	doc_files: doc_fpicker.files,
+	session_id : appsmith.store.session_id,
+	applicant_phone : applicant_phone.text,
+	current_address : applicant_current_address_inp.text,
+	applicant_email : applicant_email.text,
+	send_photo_link : send_photo_link.isSwitchedOn
+}
+}}

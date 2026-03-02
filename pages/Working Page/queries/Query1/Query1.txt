@@ -1,0 +1,1 @@
+SELECT * FROM calls."call_transcripts" LIMIT 10;

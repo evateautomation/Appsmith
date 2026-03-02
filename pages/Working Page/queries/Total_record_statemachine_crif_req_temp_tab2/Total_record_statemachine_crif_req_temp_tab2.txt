@@ -1,0 +1,1 @@
+SELECT COUNT(*) from statemachine.crif_req_temp_table where session_id ilike '%{{crif_data_table.searchText}}%';

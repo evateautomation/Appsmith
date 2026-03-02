@@ -1,0 +1,1 @@
+SELECT * FROM statemachine."create_customer" LIMIT 10;

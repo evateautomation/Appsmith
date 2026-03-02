@@ -1,0 +1,10 @@
+SELECT
+  doc_type,
+  file_type,
+  file_key,
+  file_base64
+FROM
+  statemachine.aadhaarpan_upload_temp_table
+WHERE
+  session_id ILIKE {{appsmith.store.session_id}}
+ORDER BY id;

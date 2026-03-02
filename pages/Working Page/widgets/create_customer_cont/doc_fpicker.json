@@ -1,0 +1,66 @@
+{
+  "allowedFileTypes": [],
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 29,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onFilesSelected"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onFilesSelected"
+    }
+  ],
+  "dynamicTyping": true,
+  "fileDataType": "Base64",
+  "files": [],
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{ \n  !applicant_phone.text?.trim() ||\n  !/^[6-9]\\d{9}$/.test(applicant_phone.text?.trim()) ||\n\n  !applicant_current_address_inp.text?.trim() ||\n\n  !applicant_email.text?.trim() ||\n  !/^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\\.[A-Za-z0-9-]+)+$/.test(applicant_email.text?.trim())\n}}",
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "z05q2w0ilp",
+  "label": "Upload PAN and Aadhaar",
+  "leftColumn": 0,
+  "maxFileSize": 5,
+  "maxNumFiles": "4",
+  "minWidth": 120,
+  "mobileBottomRow": 25,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 16,
+  "mobileTopRow": 21,
+  "needsErrorInfo": false,
+  "onFilesSelected": "{{ \n  send_uploaded_docs.run()\n    .then(() => Select_statemachine_aadhaarpan_upload2.run())\n    .then(() => Select_statemachine_crif_req_temp_tab2.run())\n}}",
+  "originalBottomRow": 16,
+  "originalTopRow": 12,
+  "parentColumnSpace": 19.9375,
+  "parentId": "2z5yxb8kn9",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 64,
+  "selectedFiles": [],
+  "topRow": 25,
+  "type": "FILE_PICKER_WIDGET_V2",
+  "version": 1,
+  "widgetId": "sju1ywzex5",
+  "widgetName": "doc_fpicker"
+}
